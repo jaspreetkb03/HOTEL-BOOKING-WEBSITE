@@ -138,11 +138,6 @@ npm run dev
 ✔️ Clean API design
 ✔️ Scalable backend structure
 
----
-
-## 📎 GitHub Repository
-
-👉 https://github.com/jaspreetkb03/HOTEL-BOOKING-WEBSITE
 
 ---
 
